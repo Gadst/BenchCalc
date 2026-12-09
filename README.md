@@ -40,8 +40,7 @@ Every screen remembers its values while the app is open and has its own
 ## Install
 
 Grab the APK from
-[Releases](https://github.com/Gadst/BenchCalc/releases) (replace Gadst with
-the account name once published), or build it yourself:
+[Releases](https://github.com/Gadst/BenchCalc/releases), or build it yourself:
 
 ```sh
 git clone https://github.com/Gadst/BenchCalc.git
