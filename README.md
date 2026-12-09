@@ -67,8 +67,7 @@ JAVA_HOME=/usr/lib/jvm/java-17-openjdk ANDROID_HOME=/opt/android-sdk \
 
 Because the Play-Store offerings are ad-riddled, permission-hungry and
 cluttered. This one is a single dark screen of tiles: metric-first, no
-accounts, no analytics, no network. Electrical work only — the mechanical
-(tap-drill/thread) tools will live in a separate app.
+accounts, no analytics, no network. Electrical work only.
 
 ## License
 
